@@ -1,0 +1,31 @@
+*.DS_Store
+android/*
+binary/*
+build/*
+publishing/*
+
+# imported files
+.godot/*
+presets/maps/*
+
+# addons
+~*.dll
+
+# linux env
+.mono
+
+.vscode
+
+# tmp files
+*.tmp
+__pycache__/
+
+# secrets and generated Node.js dependencies
+.env
+.env.*
+!.env.example
+node_modules/
+
+.env
+services/mongodb-api/.env
+**/node_modules/
